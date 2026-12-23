@@ -1,8 +1,8 @@
 <div align="center">
 
-# Lam Minh Thien Org
+<img src="./banner.svg" alt="Lam Minh Thien Org — Rust, Tauri v2, Developer Tools" width="100%" />
 
-**Fast, lightweight, cross-platform developer tools & desktop apps built with Rust, Tauri v2, and AI workflows.**
+<br /><br />
 
 [![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)](https://www.rust-lang.org/)
 [![Tauri v2](https://img.shields.io/badge/Tauri-v2-24C8D8?style=flat-square&logo=tauri&logoColor=white)](https://v2.tauri.app/)
