@@ -35,10 +35,10 @@
 
 *Recommended open-source tools from the community that help save computer resources and run fast even on very low-end hardware.*
 
-| Tool | Alternative To | Description | Link |
+| Tool | Alternative To | Description | Download |
 | --- | :---: | --- | :---: |
-| <img src="./icons/rscode.svg" width="28" height="28" align="absmiddle" alt="RSCode" />&nbsp; **[RSCode](https://github.com/rokartur/rscode)** | VS Code | Native Rust & GPUI port of Visual Studio Code without Electron bloat — uses a fraction of the RAM with faster startup and VS Code extension compatibility. | [![GitHub](https://img.shields.io/badge/GitHub-rokartur%2Frscode-1f6feb?style=flat-square&logo=github)](https://github.com/rokartur/rscode) |
-| <img src="./icons/kiri.svg" width="28" height="28" align="absmiddle" alt="Kiri" />&nbsp; **[Kiri](https://github.com/libracoder/kiri)** | Docker Desktop | Lightweight, high-performance Rust container runtime and drop-in alternative to Docker Desktop — minimal footprint, fast startup, and Docker Engine API compatible. | [![GitHub](https://img.shields.io/badge/GitHub-libracoder%2Fkiri-1f6feb?style=flat-square&logo=github)](https://github.com/libracoder/kiri) |
+| <img src="./icons/rscode.svg" width="28" height="28" align="absmiddle" alt="RSCode" />&nbsp; **[RSCode](https://github.com/rokartur/rscode)** | VS Code | Native Rust & GPUI port of Visual Studio Code without Electron bloat — uses a fraction of the RAM with faster startup and VS Code extension compatibility. | [![Releases](https://img.shields.io/badge/Download-Releases-238636?style=flat-square&logo=github)](https://github.com/rokartur/rscode/releases) |
+| <img src="./icons/kiri.svg" width="28" height="28" align="absmiddle" alt="Kiri" />&nbsp; **[Kiri](https://github.com/libracoder/kiri)** | Docker Desktop | Lightweight, high-performance Rust container runtime and drop-in alternative to Docker Desktop — minimal footprint, fast startup, and Docker Engine API compatible. | [![Releases](https://img.shields.io/badge/Download-Releases-238636?style=flat-square&logo=github)](https://github.com/libracoder/kiri/releases) |
 
 ---
 
