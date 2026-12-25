@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./banner.svg" alt="Lam Minh Thien Org — Rust, Tauri v2, Developer Tools" width="100%" />
+<img src="./banner.png" alt="Lam Minh Thien Org — Rust, Tauri v2, Developer Tools" width="100%" />
 
 <br /><br />
 
@@ -20,13 +20,14 @@
 
 ## Featured Projects
 
-| Project | Description | Stack |
-| --- | --- | --- |
-| **[Code Structure Generator](https://github.com/lamminhthien-org/code-structure-generator)** | Blazing-fast, deterministic code structure mapper & symbol reference graph for TS/JS and Rust — generates AI Agent Knowledge Packs and architecture docs with zero AI required. | `Rust` `Oxc` `Syn` `Tauri v2` |
-| **[Git Studio](https://github.com/lamminhthien-org/git_studio_rust_tauri)** | Fast, cross-platform Git desktop client featuring multi-account GitHub auth, commit history, cherry-pick, rebase, stashes, and inline conflict resolution. | `Rust` `Tauri v2` `JS` |
-| **[Local Dev Services](https://github.com/lamminhthien-org/local-dev-services)** | Install and manage current-user local development services natively across macOS, Linux, and Windows — no Docker Desktop or root privileges required. | `Rust` `Tauri v2` |
-| **[LiteClient](https://github.com/lamminhthien-org/liteclient)** | Unofficial, lightweight desktop GUI wrapper for Postman CLI — run requests, manage collections/environments, and sync without heavy browser overhead. | `Rust` `Tauri v2` `JS` |
-| **[Video AI Labs](https://github.com/lamminhthien-org/Video-ai-labs)** | Three.js + 2D Canvas HTML video studio and reusable AI agent skill (`threejs-html-video`) for rendering animated 3D/2D videos with Playwright & FFmpeg. | `Three.js` `Playwright` `FFmpeg` |
+| Project | Description | Stack | Download |
+| --- | --- | --- | :---: |
+| <img src="./icons/ferrodb.png" width="28" height="28" align="absmiddle" alt="FerroDB" />&nbsp; **[FerroDB](https://github.com/lamminhthien-org/FerroDB)** | Fast, native cross-platform database client for PostgreSQL, MySQL, MariaDB, SQLite, and more — built with Rust and Tauri v2. | `Rust` `Tauri v2` `React` | [![Releases](https://img.shields.io/badge/Download-Releases-238636?style=flat-square&logo=github)](https://github.com/lamminhthien-org/FerroDB/releases) |
+| <img src="./icons/code-structure-generator.png" width="28" height="28" align="absmiddle" alt="Code Structure Generator" />&nbsp; **[Code Structure Generator](https://github.com/lamminhthien-org/code-structure-generator)** | Blazing-fast, deterministic code structure mapper & symbol reference graph for TS/JS and Rust — generates AI Agent Knowledge Packs and architecture docs with zero AI required. | `Rust` `Oxc` `Syn` `Tauri v2` | [![Latest Release](https://img.shields.io/github/v/release/lamminhthien-org/code-structure-generator?style=flat-square&label=Download&color=238636&logo=github)](https://github.com/lamminhthien-org/code-structure-generator/releases/latest) |
+| <img src="./icons/git-studio.png" width="28" height="28" align="absmiddle" alt="Git Studio" />&nbsp; **[Git Studio](https://github.com/lamminhthien-org/git_studio_rust_tauri)** | Fast, cross-platform Git desktop client featuring multi-account GitHub auth, commit history, cherry-pick, rebase, stashes, and inline conflict resolution. | `Rust` `Tauri v2` `JS` | [![Latest Release](https://img.shields.io/github/v/release/lamminhthien-org/git_studio_rust_tauri?style=flat-square&label=Download&color=238636&logo=github)](https://github.com/lamminhthien-org/git_studio_rust_tauri/releases/latest) |
+| <img src="./icons/local-dev-services.png" width="28" height="28" align="absmiddle" alt="Local Dev Services" />&nbsp; **[Local Dev Services](https://github.com/lamminhthien-org/local-dev-services)** | Install and manage current-user local development services natively across macOS, Linux, and Windows — no Docker Desktop or root privileges required. | `Rust` `Tauri v2` | [![Latest Release](https://img.shields.io/github/v/release/lamminhthien-org/local-dev-services?style=flat-square&label=Download&color=238636&logo=github)](https://github.com/lamminhthien-org/local-dev-services/releases/latest) |
+| <img src="./icons/liteclient.png" width="28" height="28" align="absmiddle" alt="LiteClient" />&nbsp; **[LiteClient](https://github.com/lamminhthien-org/liteclient)** | Unofficial, lightweight desktop GUI wrapper for Postman CLI — run requests, manage collections/environments, and sync without heavy browser overhead. | `Rust` `Tauri v2` `JS` | [![Releases](https://img.shields.io/badge/Download-Releases-238636?style=flat-square&logo=github)](https://github.com/lamminhthien-org/liteclient/releases) |
+| <img src="./icons/video-ai-labs.svg" width="28" height="28" align="absmiddle" alt="Video AI Labs" />&nbsp; **[Video AI Labs](https://github.com/lamminhthien-org/Video-ai-labs)** | Three.js + 2D Canvas HTML video studio and reusable AI agent skill (`threejs-html-video`) for rendering animated 3D/2D videos with Playwright & FFmpeg. | `Three.js` `Playwright` `FFmpeg` | [![Source](https://img.shields.io/badge/Get-Source-1f6feb?style=flat-square&logo=github)](https://github.com/lamminhthien-org/Video-ai-labs) |
 
 ---
 

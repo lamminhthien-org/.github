@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e1b4b" />
+      <stop offset="50%" stop-color="#312e81" />
+      <stop offset="100%" stop-color="#0f172a" />
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="50%" stop-color="#818cf8" />
+      <stop offset="100%" stop-color="#f472b6" />
+    </linearGradient>
+  </defs>
+  <rect x="8" y="8" width="240" height="240" rx="54" fill="url(#bg)" stroke="#6366f1" stroke-opacity="0.45" stroke-width="4" />
+  <!-- 3D wireframe hexagon -->
+  <polygon points="128,44 200,86 200,170 128,212 56,170 56,86" fill="none" stroke="url(#accent)" stroke-width="6" stroke-linejoin="round" opacity="0.85" />
+  <line x1="128" y1="44" x2="128" y2="128" stroke="#38bdf8" stroke-width="3" stroke-opacity="0.45" />
+  <line x1="200" y1="170" x2="128" y2="128" stroke="#818cf8" stroke-width="3" stroke-opacity="0.45" />
+  <line x1="56" y1="170" x2="128" y2="128" stroke="#f472b6" stroke-width="3" stroke-opacity="0.45" />
+  <!-- Play triangle -->
+  <polygon points="108,92 172,128 108,164" fill="url(#accent)" />
+</svg>
